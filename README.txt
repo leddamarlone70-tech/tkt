@@ -1,15 +1,7 @@
-NETHERITE COLORS - mod 100% client (Fabric, Minecraft 1.21.11, mappings Yarn)
+NETHERITE COLORS - mod 100% client (Fabric, Minecraft 1.21.11)
 
-1. https://fabricmc.net/develop/template/ -> Minecraft 1.21.11, Yarn, Fabric API.
-   NE COCHE PAS "Split client and common sources" (tout est dans src/main).
-2. Remplace le dossier src/ du template par celui de ce zip.
-3. gradle.properties : ajoute  modmenu_version=<version pour 1.21.11>
-   (cherche-la sur https://maven.terraformersmc.com/ ou la page Mod Menu sur Modrinth)
-4. build.gradle :
-     repositories { maven { url = "https://maven.terraformersmc.com/" } }
-     dependencies {
-         modCompileOnly "com.terraformersmc:modmenu:${project.modmenu_version}"
-         modLocalRuntime "com.terraformersmc:modmenu:${project.modmenu_version}"
-     }
-5. ./gradlew build -> jar dans build/libs/ (celui sans "-sources").
-6. En jeu : Mods > Netherite Colors > Configurer, ou la commande /couleurs.
+Projet complet. Envoie TOUT le contenu de ce dossier sur GitHub (y compris le dossier .github).
+Le build se lance tout seul : onglet "Actions" -> dernier run -> "Artifacts" -> netherite-colors-jar.
+Dans le zip téléchargé, le jar à utiliser est celui SANS "-sources" dans le nom.
+
+En jeu : Mods > Netherite Colors > Configurer, ou la commande /couleurs.
