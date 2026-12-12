@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "netherite_colors",
+  "version": "1.0.0",
+  "name": "Netherite Colors",
+  "description": "Change la couleur de l'armure en netherite, des outils, de la spear et de la masse. 100% client. Réglages dans Mod Menu ou avec /couleurs.",
+  "authors": ["Toi"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["fr.netheritecolors.NetheriteColorsClient"],
+    "modmenu": ["fr.netheritecolors.ModMenuIntegration"]
+  },
+  "mixins": ["netherite_colors.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}
